@@ -163,6 +163,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 }
 .home-year{font-weight:200;font-size:clamp(38px,4.6vw,73px)}
 @media(max-width:800px){.home-year{font-size:clamp(25px,7.55vw,53px)}}
+.work .flyer{margin:28px 0 38px}
+.work .flyer blockquote,.work .flyer .translation{white-space:pre-line;line-break:strict;overflow-wrap:anywhere;font-size:clamp(16px,1.5vw,17px);line-height:2;max-width:39em;margin:0 0 16px}
+.work .flyer .translation{line-height:1.75;margin-bottom:28px}
+.work .flyer .credit{font-size:13px;text-decoration:underline;text-underline-offset:4px}
 .lineup{margin:24px 0 52px}
 .lineup .item h3:lang(ja),.lineup .item span:lang(ja){font-family:var(--gothic);font-weight:300}
 .lineup .item h3:lang(en),.lineup .item span:lang(en){font-family:var(--display);font-weight:300}
@@ -414,9 +418,95 @@ function originalTitle(d,i,t){
  const original=jpData.find(item=>item.y===d.y&&item.id===d.id).works[i][1]
  return original!==t?'<p lang="ja">'+original+'</p>':''
 }
+const flyer26={
+ "1": [
+  "近年の主題として Patio（中庭）を、外と内の境界が揺らぐ中立的な場としてとらえている。そこでは、流れ込むものと留まり続けるものが同時に存在し、役割や序列が一時的にほどける。江ノ島では、橋を渡って行き交う観光客の流れの脇で、商いを続ける土地の人の姿や、棚に並ぶ土産物、洞窟を抜ける風、潮溜まりにとどまる塩の匂いが共存している。統一性のないもの同士が繋がり合うとき、重さやバランスといった身体で捉えた感覚を手がかりに、関係がかたちを持つその瞬間を描く。",
+  "In recent years I have approached the patio, or courtyard, as a neutral space where the boundary between outside and inside shifts. What flows in coexists with what remains, and roles and hierarchies briefly unravel. On Enoshima, alongside the stream of visitors crossing the bridge in both directions, there are local people plying their trades, souvenirs on shelves, wind passing through caves and the smell of salt lingering in tide pools. When things with seemingly nothing in common connect, I draw on physical sensations of weight and balance to paint the moment a relationship takes shape."
+ ],
+ "2": [
+  "紐状の土を積み上げて形を作り、火を通して生まれる作品であること。土の紐には日々の気持ちや感覚を込めており、「かたち（＝日々の気持ちと行為の積み重なり。外側。）と、かたちの『内側』、ぽかんとした空洞」の関係の中で、観る人が何を感じどう見たてるのかを楽しみにしている。",
+  "These works come into being through the stacking of coils of clay to form a shape, then through fire. I put my daily feelings and sensations into the coils. I look forward to seeing what viewers feel and what they imagine in the relationship between the form (the accumulation of everyday feelings and actions, the exterior) and the gaping void “inside” that form."
+ ],
+ "3": [
+  "出会った人々や目にした景色、心に残った瞬間をモチーフに、それらを自身の内面を通して再構築することを制作の軸としています。積層された合板に彫り込み、陰影と線描を併せ持つ表現を試みています。身の回りの景色には、少なからず人の手が加えられており、加工木材である合板もまた、人との関わりを内包した素材です。その特性は、私が現在目にしている景色や社会のあり方とも重なります。レリーフの表面をフロッタージュによって紙に写し取り、作品を空間だけでなく壁面にも展開、立体と平面の両面から空間の可能性を探っています。",
+  "My practice centres on reconstructing the people I meet, the scenes I see and the moments that stay with me through my inner experience. Carving into layers of plywood, I seek to bring shading and line drawing together. Human hands have shaped the scenery around us to some degree. Plywood, a processed wood, also holds traces of human involvement. This quality echoes the landscape and society I see today. By making rubbings of the reliefs on paper, I extend the work onto walls as well as into the room, exploring the possibilities of space in both three and two dimensions."
+ ],
+ "4": [
+  "近年のシリーズ「像を結ぶ」。木を彫って人型の彫刻をつくり続ける本シリーズは彫刻というジャンル、または人類史の中にある「像」という存在とそれを希求する人間について考察する。今回は江ノ島という古から人の集まる場と「像」の交わりを模索しつつ、そこから発展した形を探る。",
+  "In my recent series “Forming an Image,” I continue to carve human figures in wood. I consider the place of the image in sculpture and in human history, and the people who long for such images. On Enoshima, where people have gathered since ancient times, I am looking for points of contact between this place and the image, and for forms that might grow out of that encounter."
+ ],
+ "5": [
+  "様々な場所でボールペン一本で下書き無しのドローイングを行う、「君の街まで」シリーズなどを制作。形のあるものから抽象的なテーマまで、どんな作品でもテーマのストーリーを繋げ、想像して形にして描くことを目指して活動中。今回は江の島エスカーに江の島に纏わる風景が描かれる。",
+  "My work includes the series “To Your Town,” for which I draw in various places with a single ballpoint pen and no preliminary sketch. Whether the subject has a tangible form or is an abstract theme, I aim to connect the threads of its story, imagine it and give it form through drawing. This time, scenes associated with Enoshima will appear along the Enoshima Escar."
+ ],
+ "6": [
+  "アートと美術教育を通して、地域との関わりやコミュニケーションの場を創出することを軸に活動をしている。坂道や階段を下りる間、潮風や足元の感覚が少しずつ身体に馴染み、海がまだ見えないのに旅の気分が自然と立ち上がる。この作品は、そんな旅のはじまりの心地よい揺れを表しています。",
+  "Through art and art education, I focus on creating places for communication and engagement with local communities. As you descend slopes and stairs, your body gradually grows accustomed to the sea breeze and the sensations underfoot. Even before the sea comes into view, the feeling of being on a journey naturally arises. This work expresses the pleasant sway of a journey just beginning."
+ ],
+ "7": [
+  "身近でありふれたものが、日々たくさんのインスピレーションをくれます。作ることは特別なことではなく、日記のようなもの。私の人生のテーマは二律背反、世界は正しいもの・美しいものだけではできていない。物事も人間も多面的で、誰もがどこかでマジョリティで、どこかでマイノリティ。そんな不完全なものもいいのだと思うのです。生きとし生けるもの、ありのままが魅力的だと感じます。皆が持っている弱点や矛盾をおおらかな心でながめて面白がる気持ちをいつまでも忘れないでいたいと思い、彫刻を作っています。",
+  "Familiar, ordinary things give me so much inspiration every day. Making things is as everyday as keeping a diary. The theme of my life is contradiction. The world is made up of more than just what is right and beautiful. Things and people have many sides. Each of us belongs to a majority in some ways and a minority in others. I think there is room for such imperfection. I find all living things captivating just as they are. I make sculptures in the hope of always looking generously at the weaknesses and contradictions we all have and taking delight in them."
+ ],
+ "8": [
+  "世界はどのような姿をしていたか。\n棲家や庭先といった身近な住環境、自然や動植物が育くむささやかな生態を周期的に観察することにより、対象や場所に内包される記憶や諸感覚を拾いあげ、描く行為を通じて私たちの生きる場やその先に広がる景色について問い続けている。",
+  "What did the world look like?\nBy regularly observing familiar living environments such as homes and gardens, and the small ecosystems nurtured by plants, animals and the natural world, I gather memories and sensations held within things and places. Through painting I keep asking about the places where we live and the landscapes that extend beyond them."
+ ],
+ "9": [
+  "大学在学時より、構造と装飾が一体としたミニマムかつ、自然物の幾何学的美しさに着目したテキスタイルだけで自立する立体作品を制作。幾何学、建築構造、生物など他分野を融合した制作、研究をおこなっている。",
+  "Since university I have made freestanding sculptures entirely from textiles, focusing on the geometric beauty of natural forms in which structure and ornament come together with minimal means. My work and research bring together fields including geometry, architectural structures and biology."
+ ],
+ "10": [
+  "絵具が流れ、沁み込み、滲みながら、布や木や紙と一体となるとき、そこには私の手を超えた、さまざまな出来事が生まれてきます。展望台の窓から見える江ノ島の眺望と光を絵の具の色彩と一体化させ、新たな風景を体験できる空間を作り出します。",
+  "As paint flows, soaks in and bleeds, becoming one with cloth, wood or paper, all kinds of things happen beyond the reach of my hand. I will bring together the view and light of Enoshima seen through the observation deck windows with the colours of paint, creating a space in which to experience a new landscape."
+ ],
+ "11": [
+  "「彫刻とは何か」という問いに対して、大理石という素材と向き合い、彫刻単体では立つことの出来ない彫刻「自立しない人」などの探求を続ける。数年前林に作ったアトリエは、自分一人では平らな地面すら作れず、彫刻が立つことは不可能な土地だった。そこで初めて生まれた「自立しない人」は自身が初めて自然と思えた彫刻だった。この彫刻は、自立とは様々な関係性の中にあり、自立しないことは豊かなことでもあると教えてくれた。",
+  "In asking what sculpture is, I work with marble and pursue sculptures that cannot stand alone, such as “A Person Who Cannot Stand Alone.” A few years ago I built a studio in the woods. I could not even level the ground by myself, and it was impossible to stand a sculpture there. “A Person Who Cannot Stand Alone,” first conceived there, was the first sculpture that felt natural to me. It taught me that independence exists within many relationships, and that there is richness in being unable to stand alone."
+ ],
+ "12": [
+  "窓は家と屋外の境目にあり、透明で光や熱を通し、住まいを守るためになくてはならないものです。そこに絵を描くことで、色や線が風景に浮かんでいるようにも見えてきます。窓を通して、景色と絵、人びとと絵が重なります。江の島の風景が暮らしや仕事といった日常、旅の非日常の場へ展開し、私たちはそこに新しい風景を見るのです。",
+  "Windows mark the boundary between a home and the outdoors. Transparent, admitting light and heat, they are essential to protecting the home. Painting on them can make colours and lines appear to float in the landscape. Through the window, landscape and painting overlap, as do people and painting. The scenery of Enoshima unfolds in the everyday settings of life and work and the extraordinary setting of travel. There we see a new landscape."
+ ],
+ "13": [
+  "制作を行いながらふと考えることは、絵画は四角で囲われた世界に存在することが多いということだ。制作を重ねるうちに、絵画の外側の世界に興味をもちはじめた。どのように発表するかを考えたとき、展示空間（ホワイトキューブ）に存在するものだと無意識のうちに決めている、と思ったことがきっかけだ。そのような状況を少し離れて、人間の生活と呼応した空間・自然の中に絵画の共存を模索しながら制作をしている。",
+  "As I work, it sometimes occurs to me that paintings often exist in a world bounded by a rectangle. The more I painted, the more interested I became in the world outside the painting. It began when I thought about how to show my work and realised I had unconsciously assumed that paintings belonged in an exhibition space (a white cube). Taking a little distance from that situation, I work to discover how painting can coexist with nature and with spaces that resonate with human life."
+ ],
+ "14": [
+  "「アートの人」江の島アートフェスティバル 2026ver.\n活動空間の中でアーティストの写真を撮影する個人プロジェクトの「アートの人」を始めて 10 年がたちました。今回は、江の島アートフェスティバルに参加しているアーティストの肖像を展示します。",
+  "“People of Art” — Enoshima Art Festival 2026 edition\nIt has been ten years since I began “People of Art,” a personal project photographing artists in the spaces where they work. This time I will exhibit portraits of artists taking part in the Enoshima Art Festival."
+ ]
+}
+const flyer25=[
+ "石川 直也 Naoya ISHIKAWA",
+ "小野 久留美 Kurumi ONO",
+ "翁 素曼 WENG SUMAN",
+ "加治佐 郁代子 Kayoko KAZISA",
+ "齊藤 寛之 Hiroyuki SAITO",
+ "武田 哲 Tetsu TAKEDA",
+ "竹野 優美 Yumi TAKENO",
+ "園田 将久 Masahisa SONODA",
+ "野畑 常義 Tsuneyoshi NOBATA",
+ "山本 恵海 Megumi YAMAMOTO",
+ "吉田 愛 Ai YOSHIDA",
+ "ロイ・タロー ROY TARO"
+]
+function flyerRecord(d){
+ if(d.y===2026){
+  const [original,translation]=flyer26[d.id]
+  const src='https://drive.google.com/file/d/'+(d.id<=7?'1KgMW4ZglZOuRx0QIqR7TK4EbivCkxO85':'1v34AVN6mMrYFyI8BlRurM6RypFD3FOkh')+'/view'
+  const quote='<blockquote lang="ja" cite="'+src+'">'+original+'</blockquote>'
+  return `<section class="flyer">${d.id===5?'<p>Jun SATO [ IAMPURESUGAR. ]</p>':''}${english?'<p class="translation">'+translation+'</p>':''}${quote}
+  <a class="credit" href="${src}">${tr('2026年配布フライヤーより（全文）','2026 flyer · Japanese original and English translation by the archive')} ↗</a></section>`
+ }
+ const src='https://drive.google.com/file/d/1K-QKOF03pcqb5dFgAzpJnhMUHow5nxWD/view'
+ const event=d.id===12?'<br><br>12-3<br>2025.4.12 sat. 11:00 - 13:00<br>Roy Taro Live Painting<br>at 海産物 丸だい 本店<br>住所：神奈川県藤沢市 江の島 2-1-7<br>江の島弁財天仲見世通り<br>入り口 "青銅の鳥居" 横':''
+ return `<section class="flyer"><p class="tag">${tr('作家紹介（アーカイブ編集文）','Artist note by the archive')}</p><p class="bio">${profiles[d.id-1]}</p>
+ <blockquote lang="ja" cite="${src}">${d.id}　${flyer25[d.id-1]}${event}</blockquote>
+ <a class="credit" href="${src}">${tr('2025年配布フライヤーより','From the 2025 flyer')} ↗</a></section>`
+}
 function record(d){
 let ds=data.filter(a=>a.y==d.y),next=ds[d.id%ds.length],other=data.find(a=>a.en===d.en&&a.y!==d.y)
-page.innerHTML=`<div class="work"><a href="#${d.y}">← ${d.y}　${editions[d.y][0]}</a><h1>${d.en}</h1><h2 lang="ja">${d.jp}</h2><p class="muted">${fullDate(d)}　／　${tr("展示記録","Exhibition archive")}</p>${d.y==2025?`<p>${profiles[d.id-1]}</p>`:""}${d.works.map(([n,t,desc],i)=>`<article><div class="tag">MAP　/　${n}</div>${t?'<h2>'+t+'</h2>':''}${originalTitle(d,i,t)}<h3>${where(d,n)}</h3>${(photos[d.y+'-'+d.id+'-'+n]||[]).map(p=>`<figure><img src="${p.src}" alt="${p.alt}" loading="lazy"><figcaption>${p.credit}</figcaption></figure>`).join('')}<p>${desc}</p></article>`).join('')}${other?`<a class="link" href="${url(other)}">${tr(other.y+'年の展示を見る','View the '+other.y+' exhibition')} ↗</a>`:''}${sources(d.y)}<br><div class="flex"><a href="#${d.y}">← ${tr("作家一覧","Artists")}</a><a class="link" href="${url(next)}">${tr("次の作家","Next artist")}　${artistName(next)} →</a></div></div>`}
+page.innerHTML=`<div class="work"><a href="#${d.y}">← ${d.y}　${editions[d.y][0]}</a><h1>${d.en}</h1><h2 lang="ja">${d.jp}</h2><p class="muted">${fullDate(d)}　／　${tr("展示記録","Exhibition archive")}</p>${flyerRecord(d)}${d.works.map(([n,t,desc],i)=>`<article><div class="tag">MAP　/　${n}</div>${t?'<h2>'+t+'</h2>':''}${originalTitle(d,i,t)}<h3>${where(d,n)}</h3>${(photos[d.y+'-'+d.id+'-'+n]||[]).map(p=>`<figure><img src="${p.src}" alt="${p.alt}" loading="lazy"><figcaption>${p.credit}</figcaption></figure>`).join('')}${d.y===2025&&desc?'<p>'+desc+'</p>':''}</article>`).join('')}${other?`<a class="link" href="${url(other)}">${tr(other.y+'年の展示を見る','View the '+other.y+' exhibition')} ↗</a>`:''}${sources(d.y)}<br><div class="flex"><a href="#${d.y}">← ${tr("作家一覧","Artists")}</a><a class="link" href="${url(next)}">${tr("次の作家","Next artist")}　${artistName(next)} →</a></div></div>`}
 function search(){
 page.innerHTML='<div class="tag">2025 — 2027</div><h1>Archive Index</h1><div class="bar"><input id="query" type="search" aria-label="作家・作品・会場を検索" placeholder="作家名・作品名・会場名"><select id="year" aria-label="年度"><option value="">全年度</option><option>2027</option><option>2026</option><option>2025</option></select></div><p id="count" aria-live="polite"></p><div class="list" id="result"></div>'
 const q=document.querySelector('#query'),s=document.querySelector('#year'),norm=v=>v.normalize('NFKC').toLowerCase().replace(/[\s・]/g,'')
