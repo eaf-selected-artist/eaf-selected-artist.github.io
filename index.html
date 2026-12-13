@@ -339,7 +339,7 @@ const where=(d,n)=>d.y===2026?venues[n]:n==='12-3'?tr(shop,venuesEN[2]):tr(garde
 const url=d=>'#'+d.y+'/'+d.id
 
 const pad=n=>String(n).padStart(2,'0')
-const cards=ds=>ds.map(d=>`<a class="item" href="${url(d)}">${artwork(d,true)}<small>${d.y}　/　${d.works.map(w=>w[0]).join(' · ')}</small><h3>${artistName(d)}</h3><span lang="${tr('en','ja')}" class="muted">${tr(d.en,d.jp)}</span><p>${d.works.map(([n,t])=>t||where(d,n)).filter((v,i,a)=>a.indexOf(v)===i).join(' ／ ')}</p></a>`).join('')
+const cards=ds=>ds.map(d=>`<a class="item" href="${url(d)}">${artwork(d,true)}<small>${d.y} · ${d.y===2026?tr('会場','Venue'):tr('地図番号','Map no.')} ${d.works.map(w=>d.y===2026?pad(w[0]):w[0]).join(' · ')}</small><h3>${artistName(d)}</h3><span lang="${tr('en','ja')}" class="muted">${tr(d.en,d.jp)}</span><p>${d.works.map(([n,t])=>t||where(d,n)).filter((v,i,a)=>a.indexOf(v)===i).join(' ／ ')}</p></a>`).join('')
 const page=document.getElementById('page')
 const sources=y=>english ? `<details><summary>Sources</summary>Enoshima Art Festival Selected Artist ${y} flyer, venue map and artist list
 ${y==2026?'<a href="https://www.enoshimart.com/">Festival website — Works</a><a href="https://www.fujisawabito.net/report/792/">WEB Fujisawabito — Exhibition report</a><a href="https://www.fujisawabito.net/event/1718/">WEB Fujisawabito — Event information</a>':'<a href="https://www.city.fujisawa.kanagawa.jp/kouhou/sumafo/khf-s250410/sisei01_s.html">Fujisawa City Bulletin, April 10, 2025</a><a href="https://api.shonan-el.net/public/20250524-838976726.pdf#page=2">Shonan L — Artist profiles</a><a href="https://shonan.keizai.biz/headline/3224/">Shonan Keizai Shimbun — Live painting</a>'}
