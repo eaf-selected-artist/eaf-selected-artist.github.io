@@ -168,8 +168,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 .work .flyer .translation{line-height:1.75;margin-bottom:28px}
 .work .flyer .credit{font-size:13px;text-decoration:underline;text-underline-offset:4px}
 .lineup{margin:24px 0 52px}
-.lineup .item h3:lang(ja),.lineup .item span:lang(ja){font-family:var(--gothic);font-weight:300}
-.lineup .item h3:lang(en),.lineup .item span:lang(en){font-family:var(--display);font-weight:300}
+:is(.item > h3,.item > span[lang],.work > h1[lang],.work > h2[lang],.person,.artist-name):lang(ja){font-family:var(--gothic);font-weight:300}
+:is(.item > h3,.item > span[lang],.work > h1[lang],.work > h2[lang],.person,.artist-name):lang(en){font-family:var(--display);font-weight:300}
 .artistLinks{display:flex;gap:12px 23px;flex-wrap:wrap;margin:24px 0}
 .artistLinks a{border-bottom:1px solid #9da5af;overflow-wrap:anywhere}
 .artistFoot{border-top:1px solid #bdcbcf;margin-top:32px;padding-top:18px}
@@ -506,7 +506,7 @@ function flyerRecord(d){
 }
 function record(d){
 let ds=data.filter(a=>a.y==d.y),next=ds[d.id%ds.length],other=data.find(a=>a.en===d.en&&a.y!==d.y)
-page.innerHTML=`<div class="work"><a href="#${d.y}">← ${d.y}　${editions[d.y][0]}</a><h1>${d.en}</h1><h2 lang="ja">${d.jp}</h2><p class="muted">${fullDate(d)}　／　${tr("展示記録","Exhibition archive")}</p>${flyerRecord(d)}${d.works.map(([n,t,desc],i)=>`<article><div class="tag">MAP　/　${n}</div>${t?'<h2>'+t+'</h2>':''}${originalTitle(d,i,t)}<h3>${where(d,n)}</h3>${(photos[d.y+'-'+d.id+'-'+n]||[]).map(p=>`<figure><img src="${p.src}" alt="${p.alt}" loading="lazy"><figcaption>${p.credit}</figcaption></figure>`).join('')}${d.y===2025&&desc?'<p>'+desc+'</p>':''}</article>`).join('')}${other?`<a class="link" href="${url(other)}">${tr(other.y+'年の展示を見る','View the '+other.y+' exhibition')} ↗</a>`:''}${sources(d.y)}<br><div class="flex"><a href="#${d.y}">← ${tr("作家一覧","Artists")}</a><a class="link" href="${url(next)}">${tr("次の作家","Next artist")}　${artistName(next)} →</a></div></div>`}
+page.innerHTML=`<div class="work"><a href="#${d.y}">← ${d.y}　${editions[d.y][0]}</a><h1 lang="en">${d.en}</h1><h2 lang="ja">${d.jp}</h2><p class="muted">${fullDate(d)}　／　${tr("展示記録","Exhibition archive")}</p>${flyerRecord(d)}${d.works.map(([n,t,desc],i)=>`<article><div class="tag">MAP　/　${n}</div>${t?'<h2>'+t+'</h2>':''}${originalTitle(d,i,t)}<h3>${where(d,n)}</h3>${(photos[d.y+'-'+d.id+'-'+n]||[]).map(p=>`<figure><img src="${p.src}" alt="${p.alt}" loading="lazy"><figcaption>${p.credit}</figcaption></figure>`).join('')}${d.y===2025&&desc?'<p>'+desc+'</p>':''}</article>`).join('')}${other?`<a class="link" href="${url(other)}">${tr(other.y+'年の展示を見る','View the '+other.y+' exhibition')} ↗</a>`:''}${sources(d.y)}<br><div class="flex"><a href="#${d.y}">← ${tr("作家一覧","Artists")}</a><a class="link" href="${url(next)}">${tr("次の作家","Next artist")}　<span class="artist-name">${artistName(next)}</span> →</a></div></div>`}
 function search(){
 page.innerHTML='<div class="tag">2025 — 2027</div><h1>Archive Index</h1><div class="bar"><input id="query" type="search" aria-label="作家・作品・会場を検索" placeholder="作家名・作品名・会場名"><select id="year" aria-label="年度"><option value="">全年度</option><option>2027</option><option>2026</option><option>2025</option></select></div><p id="count" aria-live="polite"></p><div class="list" id="result"></div>'
 const q=document.querySelector('#query'),s=document.querySelector('#year'),norm=v=>v.normalize('NFKC').toLowerCase().replace(/[\s・]/g,'')
@@ -706,7 +706,7 @@ function showArtist(a){
  const next=lineup[a.id%lineup.length]
  const previous=data.filter(p=>p.en===a.en || (a.ig==='sumanweng_art' && p.en==='Weng Suman'))
  page.innerHTML=`<div class="work"><a href="#2027">← ${upcoming()}</a>
- <h1>${a.en}</h1><h2 lang="ja">${a.jp}</h2>
+ <h1 lang="en">${a.en}</h1><h2 lang="ja">${a.jp}</h2>
  <p class="bio">${tr(a.ja,a.english)}</p>
  <div class="artistLinks">
  ${a.web?`<a href="https://${a.web}/">${a.ig==='mrant095'?tr('オンラインショップ','Online shop'):'Website'} ↗</a>`:''}
@@ -714,7 +714,7 @@ function showArtist(a){
  <a href="${a.source}">${tr('参考資料','Source')} ↗</a></div>
  ${previous.map(p=>`<p><a class="link" href="${url(p)}">${p.y}　${editions[p.y][0]} ↗</a></p>`).join('')}
  <div class="flex artistFoot"><a href="#2027">← ${tr('作家一覧','All artists')}</a>
- <a href="#2027/${next.id}">${tr('次の作家','Next artist')}　${artistName(next)} →</a></div></div>`
+ <a href="#2027/${next.id}">${tr('次の作家','Next artist')}　<span class="artist-name">${artistName(next)}</span> →</a></div></div>`
 }
 function showLineup(){
  page.innerHTML=`<div class="tag">2027　/　${tr('暫定','Provisional')}</div>
